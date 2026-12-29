@@ -2,7 +2,7 @@
 const estudio = {
  nombre: "Materia Sur",
  iniciales: "MS",
- correo: "",
+ correo: "estudio.materiasur@gmail.com",
  titulo: "Tradición Familiar",
  video: "corto.m4v",
  duracion: "00:13",
@@ -10,3 +10,4 @@ const estudio = {
  genre: ["01 / Ficción · Terror", "01 / Fiction · Horror"],
  award: ["7SIFF 2026 · Selección oficial · Mención especial del jurado", "7SIFF 2026 · Official Selection · Special jury mention"]
 }
+
